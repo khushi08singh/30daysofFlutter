@@ -10,7 +10,11 @@ class HomePage extends StatelessWidget {
     final String name = "khushi";
     return Scaffold(
       backgroundColor: Colors.white,
-      appBar: AppBar(title: Text("Catalog App"), backgroundColor: Colors.white),
+      appBar: AppBar(
+        title: Text("Catalog App"),
+        backgroundColor: Colors.white,
+        centerTitle: true,
+      ),
 
       body: Center(
         child: Container(
