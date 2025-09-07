@@ -9,10 +9,9 @@ class HomePage extends StatelessWidget {
     final int days = 31;
     final String name = "khushi";
     return Scaffold(
-      appBar: AppBar(
-        title: Text("Catalog App"),
-        backgroundColor: Colors.deepPurple.shade300,
-      ),
+      backgroundColor: Colors.white,
+      appBar: AppBar(title: Text("Catalog App"), backgroundColor: Colors.white),
+
       body: Center(
         child: Container(
           child: Text("Welcome to $days days of flutter by $name !!"),
